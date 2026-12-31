@@ -2,7 +2,7 @@
 
 [English](README.md) · **0.1.0** · **Minecraft 1.21.11** · Fabric · Java 21
 
-轻量级客户端 Fabric 防误食 Mod，保护 BiliCraft 特殊金苹果，避免因跨服插件差异而意外消耗。
+轻量级客户端 Fabric 防误食 Mod，保护 BiliCraft 圣诞道具“烫金苹果”，避免因跨服插件差异而意外消耗。
 新安装默认开启保护，独立运行于客户端，无需服务器安装 Mod。
 
 ## 下载与安装
